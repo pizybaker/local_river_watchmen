@@ -1,2 +1,2 @@
 # local_river_watchmen
-disaste management 
+disaster management 
